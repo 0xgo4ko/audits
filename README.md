@@ -67,6 +67,15 @@ I actively compete on leading audit platforms through my solo accounts **0xAlipe
   </thead>
   <tbody>
     <tr>
+      <td>12/2026</td>
+      <td><a href="https://www.codespect.net/">CODESPECT</a></td>
+      <td>Audit</td>
+      <td><a href="https://hub.ebsi.eu/">EBSI Licences</a></td>
+      <td>Credential Registry on EBSI</td>
+      <td>Solidity</td>
+      <td><a href="https://www.codespect.net/reports/ebsi-licences">Public</a></td>
+    </tr>
+    <tr>
       <td>06/2026</td>
       <td><a href="https://www.pashov.com/">PAG</a></td>
       <td>Triaging</td>
