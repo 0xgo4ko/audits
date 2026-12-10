@@ -1,6 +1,6 @@
 ## About Me
 
-I am a passionate smart contract security researcher with over a year of experience, a Rektoff Cohort 3 intern, and a CS undergraduate. My goal is simple: deliver top-tier audits and help secure the DeFi ecosystem.
+I am a passionate blockchain security researcher with over a year of experience, a Rektoff intern, and a CS undergraduate. My goal is simple: deliver top-tier audits and help secure the DeFi ecosystem.
 
 I actively compete on leading audit platforms through my solo accounts **0xAlipede** and **0xgo4ko**, as well as with my team **Invalidatoors**.
 
@@ -78,7 +78,7 @@ I actively compete on leading audit platforms through my solo accounts **0xAlipe
     <tr>
       <td>06/2026</td>
       <td><a href="https://www.pashov.com/">PAG</a></td>
-      <td>Triaging</td>
+      <td>Triage</td>
       <td><a href="https://github.com/Se7en-Seas/boring-vault/">Nucleus</a></td>
       <td>Yield</td>
       <td>Solidity</td>
@@ -87,7 +87,7 @@ I actively compete on leading audit platforms through my solo accounts **0xAlipe
     <tr>
       <td>06/2026</td>
       <td><a href="https://www.pashov.com/">PAG</a></td>
-      <td>Triaging</td>
+      <td>Triage</td>
       <td><a href="https://github.com/variational-research">Variational</a></td>
       <td>Perpetual</td>
       <td>Solidity</td>
@@ -96,7 +96,7 @@ I actively compete on leading audit platforms through my solo accounts **0xAlipe
     <tr>
       <td>06/2026</td>
       <td><a href="https://www.pashov.com/">PAG</a></td>
-      <td>Triaging</td>
+      <td>Triage</td>
       <td><a href="https://github.com/fbtc-xyz/fbtc-contract">FBTC</a></td>
       <td>Bridge</td>
       <td>Solidity</td>
@@ -105,7 +105,7 @@ I actively compete on leading audit platforms through my solo accounts **0xAlipe
     <tr>
       <td>06/2026</td>
       <td><a href="https://www.pashov.com/">PAG</a></td>
-      <td>Triaging</td>
+      <td>Triage</td>
       <td><a href="https://usdt0.to/">USDT0</a></td>
       <td>Stablecoin</td>
       <td>Solidity</td>
@@ -114,7 +114,7 @@ I actively compete on leading audit platforms through my solo accounts **0xAlipe
     <tr>
       <td>06/2026</td>
       <td><a href="https://www.pashov.com/">PAG</a></td>
-      <td>Triaging</td>
+      <td>Triage</td>
       <td><a href="https://github.com/sky-ecosystem">Sky</a></td>
       <td>Bridge</td>
       <td>Rust</td>
@@ -123,7 +123,7 @@ I actively compete on leading audit platforms through my solo accounts **0xAlipe
     <tr>
       <td>06/2026</td>
       <td><a href="https://www.pashov.com/">PAG</a></td>
-      <td>Triaging</td>
+      <td>Triage</td>
       <td><a href="https://github.com/near/nearcore">Near - VM Runner</a></td>
       <td>Infrastructure</td>
       <td>Rust</td>
