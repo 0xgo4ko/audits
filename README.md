@@ -22,9 +22,9 @@ I actively compete on leading audit platforms through my solo accounts **0xAlipe
 
 ### Public Competitions
 
-**Valid findings:** 6 Critical · 28 High · 29 Medium
+**Valid findings:** 6 Critical · 29 High · 32 Medium
 
-**Contest rankings:** 🥇 1× 1st · 🥈 1× 2nd · 🥉 1× 3rd · 10× Top 10 · 12× Top 15
+**Contest rankings:** 🥇 1× 1st · 🥈 1× 2nd · 🥉 1× 3rd · 11× Top 10 · 13× Top 15
 
 | Protocol | Type | Platform | Findings | Rank |
 | :--- | :--- | :--- | :--- | :---: |
@@ -32,12 +32,13 @@ I actively compete on leading audit platforms through my solo accounts **0xAlipe
 | [Metric](https://audits.sherlock.xyz/contests/1279) | DEX | ![Sherlock](https://img.shields.io/badge/Sherlock-111111?style=flat) | 3 M | 🥈 #2 |
 | [Rova](https://audits.sherlock.xyz/contests/498) | Launchpad | ![Sherlock](https://img.shields.io/badge/Sherlock-111111?style=flat) | 1 M | 🥉 #3 |
 | [Open Cover](https://audits.sherlock.xyz/contests/1222) | Insurance | ![Sherlock](https://img.shields.io/badge/Sherlock-111111?style=flat) | --- | #4 |
+| [Onlend](https://www.onlend.io/) | Lending | ![Sherlock Audit Engine](https://img.shields.io/badge/Sherlock%20Audit%20Engine-111111?style=flat) | 1 H · 3 M · 1 L | #5 |
 | [Summer.fi](https://audits.sherlock.xyz/contests/1176) | Governance | ![Sherlock](https://img.shields.io/badge/Sherlock-111111?style=flat) | 2 M | #6 |
 | [0xMarkets](https://hackenproof.com/audit-programs/0xmarkets-audit-contest) | Perpetuals | ![HackenProof](https://img.shields.io/badge/HackenProof-C6D1FF?style=flat) | 6 H · 7 M · 3 L | #7 |
 | [EverValue Coin (EVA)](https://hackenproof.com/hackers/Invalidatoors?tab=programs) | Bitcoin-backed token | ![HackenProof](https://img.shields.io/badge/HackenProof-C6D1FF?style=flat) | 1 private | #7 |
 | [Clear Macro](https://audits.sherlock.xyz/contests/1263) | Intents | ![Sherlock](https://img.shields.io/badge/Sherlock-111111?style=flat) | --- | #8 |
 | [Folks Finance](https://immunefi.com/audit-competition/audit-comp-folks-finance-staking-contracts/information) | Staking | ![Immunefi](https://img.shields.io/badge/Immunefi-D71D8C?style=flat) | 1 L | #9 |
-| [Aerodrome](https://aerodrome.finance/) | DEX | ![Sherlock AE](https://img.shields.io/badge/Sherlock%20AE-111111?style=flat) | 2 M · 2 L · 1 I | #10 |
+| [Aerodrome](https://aerodrome.finance/) | DEX | ![Sherlock Audit Engine](https://img.shields.io/badge/Sherlock%20Audit%20Engine-111111?style=flat) | 2 M · 2 L · 1 I | #10 |
 | [Liquid Ron](https://code4rena.com/audits/2025-01-liquid-ron) | Staking | ![Code4rena](https://img.shields.io/badge/Code4rena-6515D8?style=flat) | 1 M | #11 |
 | [RAIN-USDR](https://hackenproof.com/audit-programs/rain-usdr-smart-contract-audit-contest-sept-2026?tab=hackers&page=2) | Prediction Market | ![HackenProof](https://img.shields.io/badge/HackenProof-C6D1FF?style=flat) | 6 H · 4 M | #13 |
 | [DRE App](https://audits.sherlock.xyz/contests/1259) | Stablecoin | ![Sherlock](https://img.shields.io/badge/Sherlock-111111?style=flat) | --- | #14 |
