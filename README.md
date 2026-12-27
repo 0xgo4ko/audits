@@ -15,7 +15,6 @@ I actively compete on leading audit platforms through my solo accounts **0xAlipe
 | Platform | Account | Type |
 |:---|:---|:---|
 | **Sherlock** | [0xAlipede](https://audits.sherlock.xyz/watson/0xAlipede) | Solo |
-| **Sherlock** | [Invalidatoors](https://audits.sherlock.xyz/watson/Invalidatoors) | Team |
 | **HackenProof** | [Invalidatoors](https://hackenproof.com/hackers/Invalidatoors) | Team · Top 100 All-Time |
 
 ---
